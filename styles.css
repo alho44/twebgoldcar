@@ -1,5 +1,6 @@
 body {
     background-color:white;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
 
 .header {
@@ -17,20 +18,96 @@ body {
     justify-content: flex-end;
 }
 
-.menubtn, .userbtn {
+.logo {
+    width: 130px;
+    height: 30px;
+    margin: 15px 0 10px 15px;
+}
+
+.userbtnbg {
     height: 100%;
-    border: none;
     display: block;
-    color: #e8e3d5;
     background-color: #383838;
-    padding: 15px 30px 15px 30px;
+    padding: 0px 10px 0px 10px;
+}
+
+.userbtn {
+    font-weight: bolder;
+    color: #FFFFFF;
+    background-color: #757575;
+    border-radius: 5px;
+    border: none;
+    padding: 10px 30px 10px 30px;
+    margin: 12px 0 0 0;
+    cursor: pointer;
+}
+
+.menubtn {
+    font-weight: bolder;
+    background-color: #383838;
+    color: #FFFFFF;
+    border: none;
+    padding: 5px 30px 5px 10px;
+    cursor: pointer;
 }
 
 .shadebg{
     position: absolute;
     left: 0;
     display: flex;
-    background-image: linear-gradient(to top, black, #828282);
+    background-image: linear-gradient(to top,#000 30%,#272727 65%,#696969);
     width: 100%;
-    height: 50vh;
+    height: 410px;
+}
+
+.shadeimg {
+    margin-top: 40px;
+    background-image: url("img/mainbg.png");
+    background-repeat: repeat-x;
+    width: 100%;
+}
+
+.title {
+    position: absolute;
+    margin: 100px 0 0 15%;
+    display: flex;
+}
+
+.title #titletext {
+    color: #FFFFFF;
+    font-weight: 800;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.inputzone {
+    left: 0;
+    border-radius: 5px;
+    background-color: #3d3d3d;
+    position: absolute;
+    margin-top: 180px;
+    margin-left: 15%;
+    display: flex;
+    width: 70%;
+    height: 70px;
+}
+
+.locationblock {
+    margin: auto;
+    align-self: center;
+    display: flex;
+    background-color: white;
+    width: 99%;
+    height: 80%;
+}
+
+.slideshow {
+    left: 0;
+    position: absolute;
+    background-color: #3d3d3d;
+    margin-left: 20%;
+    margin-right: 20%;
+    margin-top: 340px;
+    display: flex;
+    width: 60%;
+    height: 45%;
 }
