@@ -114,7 +114,7 @@ body {
 }
 
 .recblock, .devblock {
-    margin-left: 7px;
+    margin-left: 6px;
     align-self: center;
     display: flex;
     background-color: white;    
@@ -126,7 +126,7 @@ body {
 .separator {
     background-color: #e0e0e0;
     height: 80%;
-    width: 2px; 
+    width: 2px;         
     align-self: center;
 }
 
@@ -139,7 +139,7 @@ body {
 }
 
 .hora p, .recblock p, .devblock p, .locationblock p{
-    margin: 10px;
+    margin: 10px 0 10px 10px;
     font-size: 11px;
     font-weight: bold;
     color: #b2b2b2;
@@ -197,4 +197,57 @@ body {
 
 .imgtrans {
     padding: 10px 0px 0px 10px ;
+}
+
+#textaotito {
+    color: #272727;
+    position: absolute;
+    top: 900px;
+    left: 20%;
+}
+
+#textao {
+    font-size: 13px;
+    position: absolute;
+    top: 950px;
+    left: 20%;
+    margin-right: 63%;
+    color: #3d3d3d;
+}
+
+.triplicon {
+    width: 33vw;
+    display: flex;
+    left: 35%;
+    top: 900px;
+    position: absolute;
+}   
+
+.transparent {
+    margin-top: 10px;
+}
+
+.triplicon img {
+    margin: 0 6vw 0 6vw;
+    justify-content: space-evenly;
+}
+
+.triplicon p {
+    margin: 1vh 3vw 0 2.8vw;
+    color: #383838;
+    font-weight: bold;
+    font-size: small;
+    text-align: center;
+}
+
+.center {
+    top: 1200px;
+    position: relative;
+    margin: auto;
+    width: 50%;
+}
+
+#descubratit {
+    font-size: 27px;
+    text-align: center;
 }
