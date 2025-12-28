@@ -335,8 +335,8 @@ text-align: center;
 }
 
 .gridzao {
-grid-template-columns: repeat(7, 180px);
-grid-template-rows: repeat(3, 180px);
+grid-template-columns: repeat(7, 170px);
+grid-template-rows: repeat(3, 170px);
 position: relative;
 display: grid;
 top: 1220px;
@@ -381,7 +381,7 @@ background-color: #daed56;
 }
 
 .gridzao button {
-width: 7.8vw;
+width: 7vw;
 height: 4vh;
 font-weight: bold;
 border-radius: 4px;
@@ -659,3 +659,71 @@ grid-template-columns: 1fr;
     }
 }
 
+.footerbottom {
+    left: 0;
+    top: 5000px;
+    position: absolute;
+    width: 100%;
+    height: 40vh;
+    background-image: linear-gradient(to bottom,#000 ,#6d6d6d);
+}
+
+.footerupper {
+    left: 0;
+    top: 4650px;
+    position: absolute;
+    width: 100%;
+    height: 40vh;
+    background-color: #daed56;
+}
+
+.footerupper h1 {
+    color: #383838;
+    position: relative;
+    top: 10%;
+    left: 15%;
+    width: 40%;
+}
+
+.footerupper .hilite {
+    position: relative;
+    z-index: 1;
+}
+
+.footerupper .hilite::after {
+    content: '';
+    position: absolute;
+    bottom: 2px;
+    left: 0;
+    width: 100%;
+    height: 14px;
+    background-color: #fbffc6;
+    z-index: -1;
+    opacity: 0.8;
+}
+
+.appright {
+    position: relative;
+    left: 60%;
+    top: -80%;
+    width: 400px;
+    height: 400px;
+}
+.appright img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.appleft {
+    position: relative;
+    top: 10%;
+    left: 15%;
+    width: 400px;
+}
+.appleft img {
+    padding: 5px;
+    width: 35%;
+    height: 35%;
+    object-fit: contain;
+}
