@@ -345,9 +345,9 @@ height: 410px;
 }
 
 .prev {
-top: 780px;
-left: 1050px;
-position: absolute;
+top: 210px;
+left: 60%;
+position: relative;
 cursor: pointer;
 color: #272727;
 font-weight: bold;
@@ -358,9 +358,9 @@ user-select: none;
 }
 
 .next {
-top: 780px;
-left: 1100px;
-position: absolute;
+top: 210px;
+left: 62%;
+position: relative;
 cursor: pointer;
 color: #272727;
 font-weight: bold;
@@ -504,7 +504,7 @@ border-radius: 4px;
 cursor: pointer;
 }
 
-.gridtext {
+.gridtext1, .gridtext2 {
 padding: 12px;
 color: #757575;
 font-size: small;
@@ -1119,4 +1119,102 @@ li + li::before {
   content: '|';
   padding:0 10px 0 10px ;
   color: white;
+}
+
+@media (max-width: 1000px) {
+
+    .title {
+        left: 5%;
+        width: 90%;
+    }
+
+    .langbutton, .lang-curr, .menu, .header {
+        display: none;
+    }
+
+    .inputzone {
+        justify-content: none;
+        display: flex;
+        height: 400px;
+    }
+
+    .locationblock {
+        height: 30px;
+    }
+
+    .slideshow {
+        top: 200px;
+        width: 70%;
+        height: 150px;
+    }
+    
+    .prev, .next {
+        justify-content: center;
+        top: 210px;
+    }
+
+    
+    .tripcontainer {
+        top: 200px;
+    }
+
+    #textaotito {
+        width: 100%;
+        font-size: 25px;
+    }
+
+    #textao {
+        width: 100%;
+    }
+
+    .triplicon {
+        justify-content: center;
+        top: 10%;
+        width: 40%;
+        height: 200px;
+    }
+    
+    .triplicon p {
+        width: 70%;
+        left: 15%;
+    }
+
+    .shadebg{
+        height: 800px;
+    }
+
+    .center {
+        top: 220px;
+        width: 90%;
+    }
+
+
+    .gridzao {
+        top: 240px;
+        grid-template-columns: repeat(2, 170px);
+        grid-template-rows: repeat(8, 170px);
+        display: grid;
+        height: 1000px;
+    }
+
+    .gridtext1 {
+        grid-row-start: 2;
+        grid-row-end: 2;
+    }
+
+    .gridimg2 {
+        background-color: #696969;
+        grid-column-start: 1;
+        grid-column-end: 3;
+        grid-row-start: 4;
+        grid-row-end: 6;
+}
+
+    .gridim1{
+        display: flex;
+    }
+
+    .gridgrey {
+        display: none;
+    }
 }
