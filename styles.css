@@ -89,14 +89,20 @@ cursor: pointer;
 display: flex;
 align-items: center;
 padding: 0;
+white-space: nowrap; 
 }
 
 .menubtn::after {
-content: "☰"; 
-font-size: 20px;
-margin-left: 8px;
+content: "";
+display: block;
+width: 22px;
+height: 22px;
+margin-left: 10px;
+background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23FFFFFF'%3E%3Cpath d='M3 6h18v2H3V6zm6 5h12v2H9v-2zm-6 5h18v2H3v-2z'/%3E%3C/svg%3E");
+background-repeat: no-repeat;
+background-position: center;
+background-size: contain;
 }
-
 
 .userbtn {
 font-weight: 700;
@@ -158,81 +164,165 @@ font-weight: 800;
 position: relative;
 top: 110px;
 left: 0;
-border-radius: 5px;
-background-color: #3d3d3d;
-justify-content: center;
 margin: auto;
+width: 85%;
 display: flex;
-width: 80%;
-height: 65px;
+flex-direction: column;
+background-color: transparent;
 }
 
-.locationblock {
-margin-left: 7px;
-align-self: center;
+.input-main-bar {
 display: flex;
+align-items: center; 
 background-color: white;
-width: 45%;
-height: 80%;
+border-radius: 4px;
+height: 70px;
+width: 100%;
+box-shadow: 0 5px 15px rgba(0,0,0,0.2);
 }
 
-#locationimp {
+.locationblock, .recblock, .devblock, .hora {
+display: flex;
+flex-direction: column;
+justify-content: center;
+background-color: transparent;
+height: 100%;
+padding: 0 15px;
+border-right: 1px solid #e0e0e0;
+margin: 0;
+position: relative;
+}
+
+.locationblock { flex: 3; } 
+.recblock, .devblock { flex: 1.2; }
+.hora { flex: 0.8; }
+
+.hora.no-border {
+border-right: none;
+}
+
+.locationblock p, .recblock p, .devblock p, .hora p {
+margin: 0 0 5px 0;
+font-size: 10px;
+font-weight: 700;
+color: #999;
+}
+
+.input-with-icon {
+display: flex;
+align-items: center;
+}
+
+.input-with-icon svg {
+margin-right: 8px;
+opacity: 0.5;
+}
+
+.locationblock input, .recblock input, .devblock input, .hora input {
 all: unset;
-margin-top: 27px;
-margin-left: 25px;
-position: absolute;
-display: flex;
-height: 30%;
-}
-
-#locationimp::placeholder {
-font-weight: bolder;
+font-weight: 800;
 font-size: 14px;
-}
-
-.recblock, .devblock {
-margin-left: 6px;
-align-self: center;
-display: flex;
-background-color: white;
-width: 12%;
-height: 80%;
-}
-
-
-.separator {
-background-color: #e0e0e0;
-height: 80%;
-width: 2px;
-align-self: center;
-}
-
-.hora {
-align-self: center;
-display: flex;
-background-color: white;
-width: 10%;
-height: 80%;
-}
-
-.hora p, .recblock p, .devblock p, .locationblock p{
-margin: 10px 0 10px 10px;
-font-size: 11px;
-font-weight: bold;
-color: #b2b2b2;
+color: #333;
+width: 100%;
 }
 
 .pesquisarbtn {
-font-size: large;
+background-color: #daed56; 
 border: none;
-background-color: #daed56;
-margin-left: 7px;
-margin-right: 7px;
-align-self: center;
-display: block;
-height: 80%;
-width: 150px;
+height: 100%;
+width: 150px; 
+border-radius: 0 4px 4px 0; 
+font-weight: 800;
+font-size: 16px;
+color: #000; 
 cursor: pointer;
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 10px;
+padding: 0 20px;
+}
+
+.pesquisarbtn svg {
+stroke: #000; 
+stroke-width: 2.5;
+}
+
+.input-footer {
+display: grid;
+grid-template-columns: 3fr 1.2fr 0.8fr 1.2fr 0.8fr 150px;
+align-items: center;
+margin-top: 15px;
+width: 100%;
+}
+
+.toggle-wrapper {
+grid-column: 1 / 3; 
+display: flex;
+align-items: center;
+gap: 10px;
+color: white;
+font-weight: 700;
+font-size: 12px;
+padding-left: 15px; 
+}
+
+.age-wrapper {
+grid-column: 3 / 6; 
+display: flex;
+align-items: center;
+gap: 10px;
+color: white;
+font-weight: 700;
+font-size: 12px;
+padding-left: 15px; 
+}
+
+.age-buttons { 
+display: flex; 
+gap: 5px; 
+}
+
+.switch {
+position: relative;
+display: inline-block;
+width: 36px;
+height: 20px;
+}
+
+.slider {
+position: absolute;
+cursor: pointer;
+top: 0; left: 0; right: 0; bottom: 0;
+background-color: #000;
+border: 1px solid #fff;
+transition: .4s;
+border-radius: 34px;
+}
+
+.slider:before {
+position: absolute;
+content: "";
+height: 14px; width: 14px;
+left: 2px; bottom: 2px;
+background-color: white;
+transition: .4s;
+border-radius: 50%;
+}
+
+.age-buttons button {
+background: transparent;
+border: 1px solid #fff;
+color: #fff;
+padding: 5px 10px;
+font-size: 11px;
+font-weight: 700;
+cursor: pointer;
+}
+.age-buttons button.active {
+background-color: #daed56;
+border-color: #daed56;
+color: #000;
 }
 
 .slideshow {
