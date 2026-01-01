@@ -1100,9 +1100,9 @@ font-size: 32px;
 
 .bottomlinklist {
     position: relative;
-    left: 50%;
+    left: 40%;
     top: -8%;
-    width: 700px;
+    width: 560px;
 }
 
 .bottomlinklist li {
@@ -1115,7 +1115,7 @@ font-size: 32px;
     text-decoration: none;
 }
 
-li + li::before {
+.bottomlinklist li + li::before {
   content: '|';
   padding:0 10px 0 10px ;
   color: white;
@@ -1208,13 +1208,226 @@ li + li::before {
         grid-column-end: 3;
         grid-row-start: 4;
         grid-row-end: 6;
-}
+    }
 
     .gridim1{
         display: flex;
     }
 
-    .gridgrey {
+    .gridgrey, .nonegrid {
         display: none;
+    }
+
+    .footerupper {
+        position: absolute;
+        left: 0;
+        width: 100%;
+        height: 550px;
+        top: 4850px;
+    }
+
+    .appright {
+        position: relative;
+        justify-content: center;
+        align-items: center;
+        margin: auto;
+        width: 80%;
+        left: 0;
+    }
+
+    .appleft {
+        display: flex;
+        position: relative;
+        top: 200px;
+        justify-content: center;
+        align-items: center;
+        left: 0;
+        margin: auto;
+        width: 95%;
+    }
+
+    .footerupper h1 {
+        top: 180px;
+        width: 80%;
+        left: 0;
+        margin: auto;
+        text-align: center;
+    }
+
+    .footerbottom {
+        position: absolute;
+        left: 0;
+        width: 100%;
+        height: 800px;
+        top: 5350px;
+    }
+}
+
+@media (max-width: 900px) {
+    .footerupper {
+        position: absolute;
+        left: 0;
+        width: 100%;
+        height: 550px;
+        top: 7350px;
+    }
+
+    .appright {
+        position: relative;
+        justify-content: center;
+        align-items: center;
+        margin: auto;
+        width: 80%;
+        left: 0;
+    }
+
+    .appleft {
+        display: flex;
+        position: relative;
+        top: 200px;
+        justify-content: center;
+        align-items: center;
+        left: 0;
+        margin: auto;
+        width: 95%;
+    }
+
+    .appright {
+        position: relative;
+        justify-content: center;
+        align-items: center;
+        margin: auto;
+        width: 80%;
+        left: 0;
+    }
+
+    .appleft {
+        display: flex;
+        position: relative;
+        top: 200px;
+        justify-content: center;
+        align-items: center;
+        left: 0;
+        margin: auto;
+        width: 95%;
+    }
+
+    .footerbottom {
+        position: absolute;
+        left: 0;
+        width: 100%;
+        height: 1200px;
+        top: 7850px;
+    }
+
+    .divider2 {
+        display: none;
+    }
+
+    .toplinklist {
+        top: 190px;
+        display: flex;
+        position: relative;
+        align-self: center;
+        justify-content: center;
+        left: 0;
+        margin: auto;
+    }
+
+    .toplinklist li {
+        display: block;
+        padding: 10px;
+        text-align: center;
+    }
+
+    .toplinklist ul {
+        padding: 0;
+    }
+
+    .imagesbtm {
+        position: relative;
+        display: block;
+        top: -140px;
+        margin: auto;
+        justify-content: center;
+        width: 200px;
+        left: 0;
+    }
+
+    .imagesbtm img {
+        display: flex;
+        justify-content: center;
+        margin: auto;
+        width: 60%;
+    }
+
+    .imagesoutrobtm {
+        top: 120px;
+        display: grid;
+        position: relative;
+        align-self: center;
+        justify-content: center;
+        left: 0;
+        margin: auto;
+        width: 50%;
+        height: 250px;
+    }
+    .imagesoutrobtm img {
+        align-self: center;
+        justify-content: center;
+        margin: auto;
+        width: 100px;
+    }
+
+    .footerbottom h4 {
+        width: 80%;
+        position: relative;
+        margin: auto;
+        justify-content: center;
+        left: 0;
+        top: 130px;
+        text-align: center;
+        font-weight: bold;
+    }
+
+    .gridzaofoot {
+    position: relative;
+    margin: auto;
+    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(1, 100%);
+    grid-template-rows: repeat(7, 40px);
+    width: 80%;
+    left: 0;
+    top: 150px;
+    }
+
+    .gridzaofoot a {
+        font-size: 12px;
+        text-align: center;
+    }
+    
+
+    .footerbottom p {
+        position: relative;
+        margin: auto;
+        justify-content: center;
+        left: 0;
+        text-align: center;
+        top: 170px;
+    }
+
+    .bottomlinklist {
+        position: relative;
+        margin: auto;
+        justify-content: center;
+        left: 0;
+        width: 90%;
+        text-align: center;
+        top: 200px;
+    }
+
+    .bottomlinklist ul {
+        padding: 0;
     }
 }
