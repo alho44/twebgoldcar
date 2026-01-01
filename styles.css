@@ -337,13 +337,6 @@ width: 1155px;
 height: 410px;
 }
 
-@media (max-width: 1200px) {
-    .slideshow {
-        width: 900px;
-        height: 360px;
-    }
-}
-
 .prev {
 top: 210px;
 left: 60%;
@@ -489,7 +482,7 @@ background-color: #e0e0e0;
 background-color: #000;
 }
 
-.buttongrid {
+.buttongrid1, .buttongrid2 {
 display: flex;
 justify-content: center;
 align-items: center;
@@ -497,8 +490,8 @@ background-color: #daed56;
 }
 
 .gridzao button {
-width: 7vw;
-height: 4vh;
+width: 100%;
+padding: 10px;
 font-weight: bold;
 border-radius: 4px;
 cursor: pointer;
@@ -563,6 +556,18 @@ height: 100px;
 width: auto;
 opacity: 0.8;
 }
+
+@media (max-width: 1200px) {
+    .slideshow {
+        width: 900px;
+        height: 360px;
+    }
+    .gridzao {
+        grid-template-columns: repeat(7, 140px);
+        grid-template-rows: repeat(3, 140px);
+    }
+}
+
 
 @media (max-width: 900px) {
 .container-promo {
@@ -1144,7 +1149,7 @@ font-size: 32px;
 
     .slideshow {
         top: 200px;
-        width: 70%;
+        width: 85%;
         height: 150px;
     }
     
@@ -1168,10 +1173,12 @@ font-size: 32px;
     }
 
     .triplicon {
+        margin: auto;
         justify-content: center;
-        top: 10%;
+        top: 14%;
         width: 40%;
         height: 200px;
+        left: 0;
     }
     
     .triplicon p {
@@ -1191,27 +1198,49 @@ font-size: 32px;
 
     .gridzao {
         top: 240px;
-        grid-template-columns: repeat(2, 170px);
-        grid-template-rows: repeat(8, 170px);
+        grid-template-columns: repeat(2, 140px);
+        grid-template-rows: repeat(8, 140px);
         display: grid;
         height: 1000px;
+        gap: 10px;
     }
 
     .gridtext1 {
-        grid-row-start: 2;
-        grid-row-end: 2;
+        margin: auto;
+        grid-column-start: 1;
+        grid-column-end: 3;
+        grid-row-start: 3;
+        grid-row-end: 3;
     }
 
-    .gridimg2 {
-        background-color: #696969;
+    .buttongrid1 {
         grid-column-start: 1;
         grid-column-end: 3;
         grid-row-start: 4;
-        grid-row-end: 6;
+        grid-row-end: 4;
+    }
+
+    .gridimg2 {
+        grid-column-start: 1;
+        grid-column-end: 3;
+        grid-row-start: 5;
+        grid-row-end: 7;
+    }
+
+    .gridtext2 {
+        margin: auto;
+        grid-column-start: 1;
+        grid-column-end: 3;
+        grid-row-start: 7;
+        grid-row-end: 7;
     }
 
     .gridim1{
         display: flex;
+    }
+
+    .buttongrid1, .buttongrid2 {
+        padding: 40px;
     }
 
     .gridgrey, .nonegrid {
@@ -1264,6 +1293,7 @@ font-size: 32px;
 }
 
 @media (max-width: 900px) {
+
     .footerupper {
         position: absolute;
         left: 0;
