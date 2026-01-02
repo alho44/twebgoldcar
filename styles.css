@@ -1144,8 +1144,9 @@ color: white;
     .lang-curr {
         display: flex;
         flex-grow: 1;
-        justify-content: center;
-        padding-right: 5px;
+        justify-content: flex-end;
+        align-items: center;
+        padding-right: 10px;
     }
 
     .langbutton {
@@ -1167,6 +1168,7 @@ color: white;
         padding: 0;
         background-color: #333;
         height: 100%;
+        align-items: center;
     }
 
     .userbtnbg {
@@ -1175,7 +1177,14 @@ color: white;
     }
 
     .menubtn {
-        font-size: 0;
+        font-size: 13px;
+        color: #fff;
+        display: flex;
+        align-items: center;
+        padding: 0 15px;
+        text-transform: uppercase;
+        font-weight: bold;
+        height: 100%;
     }
 
     .userbtn {
