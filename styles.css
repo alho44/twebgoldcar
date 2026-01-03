@@ -20,9 +20,19 @@ display: flex;
 align-items: center; 
 }
 
+.mobilemenu {
+    display: none;
+}
+
+.mobilemenu p {
+    display: none;
+}
+
 .logo {
+position: relative;
+justify-content: center;
 width: 130px;
-height: auto;
+top: 20px;
 margin-left: 20px; 
 }
 
@@ -1519,6 +1529,22 @@ color: white;
     .menu, .logo, .lang-curr {
         display: none;
         width: 0;
+    }
+
+    .mobilemenu {
+        position: relative;
+        display: flex;
+        width: 80%;
+        height: 60px;
+        margin: auto;
+        justify-content: space-evenly;
+        align-self: center;
+    }
+
+    .mobilemenu p {
+        display: flex;
+        color: #96a342;
+        font-weight: bolder;
     }
 
 }
