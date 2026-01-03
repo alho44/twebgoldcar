@@ -74,12 +74,17 @@
     </div>
 </div>
     <div class="slideshow">
-        <div class="imgtransition">
-            <img src="img/bannergoclub.jpg" id="imggoclub">
+        <div class="imgtransition" style="transition: 0.5s linear; width: 1280px; transform: translate3d(0px, 0px, 0px);">
+            <div class="imgcarr active w3-animate-top">
+                <img src="img/bannergoclub.jpg" alt="imggoclub">
+            </div>
+            <div class="imgcarr w3-animate-top">
+                <img src="img/10kcarros15.jpg" alt="">
+            </div>
         </div>
     </div>
-    <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
-    <a class="next" onclick="plusSlides(1)">&#10095;</a>
+    <a id="prev">&#10094;</a>
+    <a id="next">&#10095;</a>
 
     <div class="tripcontainer">
         <h2 id="textaotito">Aluguer de Carros baratos</h2>
@@ -280,4 +285,5 @@
         </div>
     </footer>
 </body>
+<script src="main.js"></script>
 </html>
